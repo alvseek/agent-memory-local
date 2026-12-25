@@ -200,7 +200,7 @@ Apply the [Localized Home Resolution component]([path-to-agent-memory-local]/com
 
 ## Non-Goals (this iteration)
 
-- **De-localization / reversal** — forward-only. Add a reverse flow only if a real engagement needs it.
+- **De-localization / reversal** — owned by `/centralize-context`, not this procedure.
 - **Localizing identity memory** (reasoning, emotion, RAS), **general** (cross-project) knowledge, or **business / strategy / relationship** context — the preserved safety boundary; these never localize. (The boundary is identity-vs-work-product: episodic + project-scoped knowledge DO localize, into `.agents/`.)
 - **Sub-map fractal localization** — the root map + its context localize; existing sub-maps keep their placement.
 

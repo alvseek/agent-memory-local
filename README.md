@@ -26,6 +26,7 @@ HOME = { MAP_PATH, CONTEXT_DIR, SESSION_DIR, KNOWLEDGE_DIR }
 
 `procedures/`
 - `localize-context` — graduate a consenting project's memory into its own repo (the mover).
+- `centralize-context` — the reverse: move a localized project's memory back into the central store (Munnin and Hermod).
 - `load-local-context` — read the localized home (episodic + project knowledge + map) and inline the write override.
 - `awaken-local` — the localized awakening entry: `/awaken-coder` with its detection replaced by a direct `/load-local-context`.
 - `local-wrap-up` — the localized wrap-up entry: re-assert the home, then run `/project-wrap-up`.
